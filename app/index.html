@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DompetKita — Anggaran Rumah Tangga Keluarga Hartono</title>
+<meta name="description" content="DompetKita membantu Keluarga Hartono mengatur pemasukan, pengeluaran, anggaran, dan tabungan setiap bulan — semuanya tersimpan di perangkat Anda.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='7' width='28' height='19' rx='4' fill='%230f766e'/%3E%3Ccircle cx='23' cy='19' r='3.2' fill='%23fbbf24'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="30" height="30"><rect x="2" y="7" width="28" height="19" rx="4" fill="#0f766e"/><rect x="2" y="7" width="28" height="6" rx="3" fill="#14b8a6"/><circle cx="23" cy="19" r="3.2" fill="#fbbf24"/><circle cx="23" cy="19" r="1.2" fill="#0f766e"/></svg>
+      </span>
+      <span class="brand-text"><strong>DompetKita</strong><small>Anggaran Rumah Tangga</small></span>
+    </a>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="#/" data-nav="dashboard">Dasbor</a>
+      <a href="#/transactions" data-nav="transactions">Transaksi</a>
+      <a href="#/budgets" data-nav="budgets">Anggaran</a>
+      <a href="#/goals" data-nav="goals">Tabungan</a>
+      <a href="#/insights" data-nav="insights">Wawasan</a>
+    </nav>
+    <div class="month-picker">
+      <label for="monthSelect">Bulan</label>
+      <select id="monthSelect" aria-label="Pilih bulan"></select>
+    </div>
+  </div>
+</header>
+
+<main class="wrap" id="view" aria-live="polite"></main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p><strong>DompetKita</strong> — anggaran Keluarga Hartono, Jakarta. Semua data tersimpan di peramban Anda (localStorage) dan tidak pernah dikirim ke mana pun.</p>
+    <p class="footer-actions">
+      <button type="button" id="exportBtn" class="btn btn-ghost">Unduh data (JSON)</button>
+      <button type="button" id="resetBtn" class="btn btn-ghost">Kembalikan data contoh</button>
+    </p>
+    <p class="fineprint">Angka dalam rupiah (Rp). Dibuat sebagai situs statis — tanpa pelacak, tanpa iklan, tanpa koneksi internet.</p>
+  </div>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="data.js"></script>
+<script src="store.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
